@@ -1,49 +1,61 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi,%20I'm%20Abhishek!&fontSize=42&fontColor=fff" alt="Header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi,%20I'm%20Abhishek!&fontSize=42&fontColor=fff" alt="Header banner" />
 
-  <h1>Abhishek Mule</h1>
+<h1>Abhishek Mule</h1>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Cybersecurity+Enthusiast;Problem+Solver;Building+Impactful+Products" alt="Typing banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Cybersecurity+Enthusiast;Problem+Solver;Builder+of+Ideas;Always+Learning" alt="Typing SVG" />
 
-  <p>
-    <a href="https://github.com/abhishek-mule"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://www.linkedin.com/in/abhishek-mule-4706b9292"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://instagram.com/Abhi_mule27"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-    <a href="https://youtube.com/@Mr.knowletz"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  </p>
-
-</div>
+<p>
+  <a href="https://github.com/abhishek-mule"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/abhishek-mule-4706b9292"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/Abhi_mule27"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://youtube.com/@Mr.knowletz"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=abhishek-mule&label=Profile+Views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
+</div>
+
 ---
 
-## About Me
+## 🚀 About Me
 
-I’m a developer passionate about building modern web experiences, solving real-world problems, and continuously learning at the edge of technology. My focus spans full-stack development, cybersecurity, open-source work, and product-focused engineering.
+I’m a developer who loves turning ideas into products, solving real-world problems, and continuously leveling up in tech. My focus includes full-stack development, cybersecurity, and building software that feels clean, scalable, and impactful.
+
+I believe great code is not just functional — it is readable, thoughtful, and created with purpose.
 
 ```javascript
 const abhishek = {
   role: "Full-Stack Developer",
   location: "India 🇮🇳",
-  focus: ["Web Development", "Cybersecurity", "Open Source", "Product Building"],
+  focus: ["Web Development", "Cybersecurity", "Product Building", "Open Source"],
   stack: {
     frontend: ["React", "Next.js", "Vue", "Flutter"],
     backend: ["Node.js", "Express", "FastAPI", "GraphQL"],
     databases: ["PostgreSQL", "MongoDB", "MySQL"],
     devops: ["Docker", "AWS", "Git", "Linux"]
   },
-  currentlyLearning: ["Ethical Hacking", "Cloud Architecture", "System Design"],
-  mantra: "Build, learn, ship, repeat."
+  mantra: "Build. Learn. Ship. Repeat.",
+  currentlyLearning: ["Ethical Hacking", "System Design", "Cloud Architecture"]
 };
 ```
 
 ---
 
-## Tech Stack
+## 🧠 What I Do
+
+- Build modern web applications with a strong user-first mindset
+- Design APIs and systems that are clean, secure, and scalable
+- Explore cybersecurity and practical security engineering
+- Turn side projects into meaningful experiences and learning opportunities
+- Keep improving through consistent coding, iteration, and curiosity
+
+---
+
+## 🛠️ Tech Stack
 
 ### Languages
 
@@ -80,7 +92,7 @@ const abhishek = {
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=abhishek-mule&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
@@ -93,15 +105,15 @@ const abhishek = {
 
 ---
 
-## Daily Activity Consistency
+## 🌱 Daily Activity Consistency
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-mule&theme=react-dark&hide_border=true&area=true&custom_title=Daily%20Commit%20Consistency" alt="Daily commit consistency" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-mule&theme=react-dark&hide_border=true&area=true&custom_title=Daily%20Commit%20Consistency" alt="Daily commit consistency graph" />
 </p>
 
 ---
 
-## Contribution Graph
+## 📈 Contribution Graph
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-mule&theme=react-dark&hide_border=true&area=true&custom_title=Abhishek%20Mule%20Contribution%20Graph" alt="Contribution graph" />
@@ -109,15 +121,15 @@ const abhishek = {
 
 ---
 
-## Profile Summary
+## 🧩 Profile Summary
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhishek-mule&theme=radical" alt="Profile Summary" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhishek-mule&theme=radical" alt="Profile summary" />
 </p>
 
 <div align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abhishek-mule&theme=radical" alt="Stats" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=abhishek-mule&theme=radical&utcOffset=5.5" alt="Productive Time" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=abhishek-mule&theme=radical&utcOffset=5.5" alt="Productive time" />
 </div>
 
 <div align="center">
@@ -127,7 +139,7 @@ const abhishek = {
 
 ---
 
-## Featured Projects
+## 🌟 Featured Projects
 
 <p align="center">
   <a href="https://github.com/abhishek-mule/Abhira">
@@ -149,21 +161,13 @@ const abhishek = {
 
 ---
 
-## Connect With Me
+## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhishek-mule-4706b9292">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/abhishek-mule">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://instagram.com/Abhi_mule27">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://youtube.com/@Mr.knowletz">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
+  <a href="https://www.linkedin.com/in/abhishek-mule-4706b9292"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/abhishek-mule"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://instagram.com/Abhi_mule27"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://youtube.com/@Mr.knowletz"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
 
 <p align="center">
@@ -175,11 +179,13 @@ const abhishek = {
 ---
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote" />
-  <br /><br />
-  <h3>"Code is like humor. When you have to explain it, it's bad."</h3>
-  <p><strong>— Cory House</strong></p>
-  <p>Thanks for visiting! Let’s build something impactful together. 🚀</p>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote" />
+
+<h3>“The best way to predict the future is to build it.”</h3>
+<p><strong>— Alan Kay</strong></p>
+<p>Thanks for visiting. Let’s build something impactful together. 🚀</p>
+
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer" />
