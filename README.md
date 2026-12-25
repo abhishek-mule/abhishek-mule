@@ -99,25 +99,49 @@ I’m a developer who loves turning ideas into useful products, solving real-wor
 
 *Curious what I’m working on? Start with one of these repositories:*
 
-<p align="center">
-  <a href="https://github.com/abhishek-mule/Abhira"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-mule&repo=Abhira&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&icon_color=F472B6" alt="Abhira repository card" /></a>
-  <a href="https://github.com/abhishek-mule/Ledger"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-mule&repo=Ledger&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&icon_color=F472B6" alt="Ledger repository card" /></a>
-  <a href="https://github.com/abhishek-mule/JobZo"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-mule&repo=JobZo&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&icon_color=F472B6" alt="JobZo repository card" /></a>
-  <a href="https://github.com/abhishek-mule/Mini-GitOps-Tool"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-mule&repo=Mini-GitOps-Tool&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&icon_color=F472B6" alt="Mini-GitOps-Tool repository card" /></a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/abhishek-mule/Abhira"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-mule&repo=Abhira&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&icon_color=F472B6&cache_seconds=1800" alt="Abhira repository card" /></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/abhishek-mule/Ledger"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-mule&repo=Ledger&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&icon_color=F472B6&cache_seconds=1800" alt="Ledger repository card" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/abhishek-mule/JobZo"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-mule&repo=JobZo&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&icon_color=F472B6&cache_seconds=1800" alt="JobZo repository card" /></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/abhishek-mule/Mini-GitOps-Tool"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-mule&repo=Mini-GitOps-Tool&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&icon_color=F472B6&cache_seconds=1800" alt="Mini-GitOps-Tool repository card" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 04 &nbsp; / &nbsp; The GitHub signal
 
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=abhishek-mule&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&icon_color=F472B6" alt="Abhishek's GitHub statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-mule&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9" alt="Most-used programming languages" />
-  <br />
-  <img width="70%" src="https://streak-stats.demolab.com?user=abhishek-mule&theme=tokyonight-duo&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
-  <br />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-mule&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=F472B6&area=true&hide_border=true&custom_title=Contribution%20Pulse" alt="GitHub contribution activity graph" />
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=abhishek-mule&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&icon_color=F472B6&cache_seconds=1800" alt="Abhishek's GitHub statistics" />
+    </td>
+    <td align="center" width="50%">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-mule&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&cache_seconds=1800" alt="Most-used programming languages" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img width="100%" src="https://streak-stats.demolab.com?user=abhishek-mule&theme=tokyonight-duo&hide_border=true&background=0D1117&cache_seconds=1800" alt="GitHub contribution streak" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-mule&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=F472B6&area=true&hide_border=true&custom_title=Contribution%20Pulse&cache_seconds=1800" alt="GitHub contribution activity graph" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -125,13 +149,16 @@ I’m a developer who loves turning ideas into useful products, solving real-wor
 
 **Full Stack Developer | DSA Enthusiast**
 
-<div align="center">
-  <a href="https://leetcode.com/u/tA0cqaeVNZ/">
-    <img src="https://leetcard.jacoblin.cool/tA0cqaeVNZ?theme=dark&ext=contest" alt="LeetCode Statistics" />
-  </a>
-  <br /><br />
-  <img src="https://leetcard.jacoblin.cool/tA0cqaeVNZ?theme=dark&ext=heatmap" alt="LeetCode Heatmap" />
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://leetcode.com/u/tA0cqaeVNZ/"><img width="100%" src="https://leetcard.jacoblin.cool/tA0cqaeVNZ?theme=dark&ext=contest&hide=border" alt="LeetCode Statistics" /></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://leetcode.com/u/tA0cqaeVNZ/"><img width="100%" src="https://leetcard.jacoblin.cool/tA0cqaeVNZ?theme=dark&ext=heatmap&hide=border" alt="LeetCode Heatmap" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
