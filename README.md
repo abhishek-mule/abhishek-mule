@@ -14,6 +14,7 @@
   <a href="https://www.linkedin.com/in/abhishek-mule-4706b9292"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://instagram.com/Abhi_mule27"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://youtube.com/@Mr.knowletz"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://leetcode.com/u/tA0cqaeVNZ/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <br /><br />
   <img src="https://komarev.com/ghpvc/?username=abhishek-mule&label=PROFILE%20VIEWS&color=5B2EFF&style=flat" alt="Profile views" />
 </div>
@@ -120,7 +121,21 @@ I’m a developer who loves turning ideas into useful products, solving real-wor
 
 ---
 
-## 05 &nbsp; / &nbsp; Find me around the web
+## 05 &nbsp; / &nbsp; LeetCode
+
+**Full Stack Developer | DSA Enthusiast**
+
+<div align="center">
+  <a href="https://leetcode.com/u/tA0cqaeVNZ/">
+    <img src="https://leetcard.jacoblin.cool/tA0cqaeVNZ?theme=dark&ext=contest" alt="LeetCode Statistics" />
+  </a>
+  <br /><br />
+  <img src="https://leetcard.jacoblin.cool/tA0cqaeVNZ?theme=dark&ext=heatmap" alt="LeetCode Heatmap" />
+</div>
+
+---
+
+## 06 &nbsp; / &nbsp; Find me around the web
 
 <div align="center">
   <a href="https://github.com/abhishek-mule">GitHub</a> &nbsp;·&nbsp;
